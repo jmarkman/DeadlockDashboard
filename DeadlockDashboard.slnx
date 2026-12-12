@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="docs/adr/README.md" />
+  </Folder>
+  <Project Path="src/Api/DeadlockDashboard.Api.csproj" />
+  <Project Path="src/AppHost/DeadlockDashboard.AppHost.csproj" />
+</Solution>
