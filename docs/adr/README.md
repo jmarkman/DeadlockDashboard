@@ -10,7 +10,9 @@ Records are never deleted; a reversed decision is marked `Superseded by ADR-NNNN
 | [0003](0003-storage-account-for-function-app.md) | Provision a storage account for the Function App | Accepted |
 | [0004](0004-use-azure-sql-database-serverless.md) | Use Azure SQL Database serverless for stat history | Accepted |
 | [0005](0005-use-application-insights-for-monitoring.md) | Use Application Insights for monitoring | Accepted |
-| [0006](0006-use-managed-identity-between-resources.md) | Use managed identity between Azure resources | Accepted |
+| [0006](0006-use-managed-identity-between-resources.md) | Use managed identity between Azure resources | Superseded by ADR-0007 |
+| [0007](0007-use-user-assigned-managed-identity.md) | Use a user-assigned managed identity for the Function App | Accepted |
+| [0008](0008-consume-deadlock-api-client-as-git-submodule.md) | Use the official deadlock-api C# client as a git submodule | Accepted |
 
 ## Deferred decisions (not yet recorded)
 

@@ -1,0 +1,5 @@
+[submodule "external/openapi-clients"]
+	path = external/openapi-clients
+	url = https://github.com/deadlock-api/openapi-clients.git
+	shallow = true
+	branch = master

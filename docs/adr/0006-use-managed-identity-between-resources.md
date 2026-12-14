@@ -1,6 +1,6 @@
 # 0006. Use managed identity between Azure resources
 
-- Status: Accepted
+- Status: Superseded by [ADR-0007](0007-use-user-assigned-managed-identity.md)
 - Date: 2026-12-09
 
 ## Context and Problem Statement

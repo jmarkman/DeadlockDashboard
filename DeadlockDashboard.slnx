@@ -2,6 +2,9 @@
   <Folder Name="/docs/">
     <File Path="docs/adr/README.md" />
   </Folder>
+  <Folder Name="/external/">
+    <Project Path="external/openapi-clients/csharp/src/DeadlockApiClient/DeadlockApiClient.csproj" />
+  </Folder>
   <Project Path="src/Api/DeadlockDashboard.Api.csproj" />
   <Project Path="src/AppHost/DeadlockDashboard.AppHost.csproj" />
 </Solution>
